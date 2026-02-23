@@ -2155,7 +2155,7 @@ SPEC CHECKSUMS:
   React-utils: 172d467a9c037d5ed51ee6eeaa6ad30ca1ebe1b1
   React-webperformancenativemodule: 9e3c5032dd30bf6418b741ab54ad26187b1c94c3
   ReactAppDependencyProvider: 625d2f6d9d5ef01acc9dfe2b5385504bbffd2ad0
-  ReactCodegen: 27937747ddc743fcb66a8dc19e8edf60188d94cc
+  ReactCodegen: 2bd98fdfc7bff61423a59148a9ae9b2d8165bfa5
   ReactCommon: cc0e38600f82487c5fe5d29150abb6fa9d981986
   ReactNativeDependencies: 98cba457efa63dbbb63f503bbefefc664d0e9675
   Yoga: 0a3b1e85da3524bdc3e0161818c8881ad363f97b
