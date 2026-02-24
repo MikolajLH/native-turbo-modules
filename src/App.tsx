@@ -1,10 +1,4 @@
-import {
-  StatusBar,
-  StyleSheet,
-  Text,
-  useColorScheme,
-  View,
-} from 'react-native';
+import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
 import {
   SafeAreaProvider,
   useSafeAreaInsets,
@@ -27,17 +21,13 @@ function AppContent() {
 
   return (
     <View style={[styles.container, safeAreaInsets]}>
-      <Text>Hello World!</Text>
       <TurboModulesWorkshop />
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: 'green',
-  },
+  container: {},
 });
 
 export default App;
