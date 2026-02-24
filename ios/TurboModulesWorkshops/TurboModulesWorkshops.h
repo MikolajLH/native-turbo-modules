@@ -10,7 +10,7 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface TurboModulesWorkshops : NSObject <NativeTurboModulesWorkshopsSpec>
+@interface TurboModulesWorkshops : NativeTurboModulesWorkshopsSpecBase <NativeTurboModulesWorkshopsSpec>
 
 @end
 
